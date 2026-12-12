@@ -1,3 +1,4 @@
+import { recoverFirestore } from '../recovery'
 import type { User } from 'firebase/auth'
 import { useMemo, useState } from 'react'
 import { createMatch } from '../game/actions'
@@ -44,6 +45,7 @@ export function NewMatch({ user, me, history }: { user: User; me: Profile; histo
       const id = await createMatch(user, me, { mode, length, hardMode, boardCount: 1 }, opp ? { uid: opp[0], profile: { ...opp[1], name: nameOf(opp[0]) } } : null, history)
       go(`/m/${id}`)
     } catch (e) {
+      if (recoverFirestore(e)) return
       setError((e as Error).message)
       setBusy(false)
     }

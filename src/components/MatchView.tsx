@@ -1,3 +1,4 @@
+import { recoverFirestore } from '../recovery'
 import type { User } from 'firebase/auth'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { callOffMatch, deleteMatch, joinMatch, pickFaceoffWord, resignMatch, revealWord, startRematch, submitGuesses } from '../game/actions'
@@ -183,6 +184,7 @@ function Game({
       if (written) onSaved(written)
       return true
     } catch (e) {
+      if (recoverFirestore(e)) return false
       showToast((e as Error).message || 'Something went wrong', 3000)
       return false
     } finally {
@@ -299,6 +301,7 @@ function Game({
     try {
       go(`/m/${await startRematch(user, myProfile, match, { uid: opp, profile: match.profiles[opp] }, history)}`)
     } catch (e) {
+      if (recoverFirestore(e)) return
       showToast((e as Error).message, 3000)
     } finally {
       setBusy(false)
@@ -325,6 +328,7 @@ function Game({
       const written = await joinMatch(user, myProfile, match.id, history)
       if (written) onSaved(written)
     } catch (e) {
+      if (recoverFirestore(e)) return
       showToast((e as Error).message, 3000)
     } finally {
       setBusy(false)
@@ -338,6 +342,7 @@ function Game({
     try {
       onSaved(await resignMatch(me, match.id))
     } catch (e) {
+      if (recoverFirestore(e)) return
       showToast((e as Error).message, 3000)
     }
   }
@@ -350,6 +355,7 @@ function Game({
     try {
       onSaved(await callOffMatch(me, match.id))
     } catch (e) {
+      if (recoverFirestore(e)) return
       showToast((e as Error).message, 3000)
     }
   }

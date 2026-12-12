@@ -1201,3 +1201,27 @@ button {
     user-select: none;
   }
 }
+
+.recovery {
+  width: min(90vw, 360px);
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--text);
+  background: var(--bg);
+  text-align: center;
+}
+.recovery::backdrop {
+  background: rgb(0 0 0 / 55%);
+}
+.recovery h2 {
+  margin: 0;
+  font-size: 20px;
+}
+.recovery p {
+  margin: 12px 0 0;
+  line-height: 1.4;
+}
+.recovery .btn {
+  margin-top: 18px;
+}

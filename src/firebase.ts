@@ -1,4 +1,4 @@
-import { initializeApp } from 'firebase/app'
+import { initializeApp, onLog } from 'firebase/app'
 import { connectAuthEmulator, getAuth, GoogleAuthProvider, signInWithCredential } from 'firebase/auth'
 import {
   connectFirestoreEmulator,
@@ -10,6 +10,16 @@ import {
   persistentMultipleTabManager,
 } from 'firebase/firestore'
 import { firebaseConfig } from './firebaseConfig'
+import { recoverFirestore } from './recovery'
+
+// Firestore logs assertions before throwing, even when a background listener
+// swallows the exception and no action handler sees it.
+onLog(
+  ({ type, message }) => {
+    if (type === '@firebase/firestore') recoverFirestore(message)
+  },
+  { level: 'error' },
+)
 
 // `npm run dev:emu` talks to local emulators instead of the real project.
 const emulator = import.meta.env.DEV && import.meta.env.VITE_EMULATOR === '1'
@@ -38,7 +48,7 @@ async function reconnect() {
     await disableNetwork(db)
     await enableNetwork(db)
   } catch (e) {
-    console.warn('Reconnect failed', e)
+    if (!recoverFirestore(e)) console.warn('Reconnect failed', e)
   }
 }
 document.addEventListener('visibilitychange', () => {
