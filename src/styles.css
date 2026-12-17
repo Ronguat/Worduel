@@ -1110,6 +1110,26 @@ button {
   border-radius: 19px;
   padding-right: 3px;
 }
+.field-tools {
+  display: flex;
+  flex: none;
+}
+/* once the message wraps, the text takes the full width and the buttons move to a row underneath */
+.chat-field.stacked {
+  flex-wrap: wrap;
+}
+.chat-field.stacked textarea {
+  flex-basis: 100%;
+  padding-right: 14px;
+  padding-bottom: 2px;
+}
+.chat-field.stacked .field-tools {
+  width: 100%;
+  justify-content: flex-end;
+}
+.chat-field.stacked .icon-btn {
+  height: 30px;
+}
 .chat-field:focus-within {
   border-color: var(--text-dim);
 }
