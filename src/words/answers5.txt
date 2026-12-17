@@ -19,7 +19,7 @@ actor
 acute
 adage
 adapt
-added
+added 0.5
 adder
 adept
 adieu
@@ -46,7 +46,7 @@ aging
 agony
 agree
 ahead
-aided
+aided 0.5
 aides
 aimed
 aired
@@ -56,7 +56,7 @@ album
 alder
 alert
 algae
-algal
+algal 0.25
 alias
 alibi
 alien
@@ -83,10 +83,10 @@ amaze
 amber
 amend
 amigo
-amine
+amine 0.25
 amino
 amiss
-amity
+amity 0.25
 among
 amour
 ample
@@ -98,7 +98,7 @@ angle
 angry
 angst
 anime
-anion
+anion 0.25
 anise
 ankle
 annex
@@ -123,20 +123,20 @@ armed
 armor
 aroma
 arose
-arras
+arras 0.25
 array
 arrow
 arsed
 arson
 artsy
 ascot
-ashes
+ashes 0.5
 aside
 asked
 askew
 aspen
 assay
-asses
+asses 0.5
 asset
 aster
 atlas
@@ -164,55 +164,55 @@ awoke
 axial
 axiom
 axles
-axons
+axons 0.25
 azure
-babel
-babes
-backs
+babel 0.5
+babes 0.25
+backs 0.5
 bacon
 badge
 badly
 bagel
-baggy
-bails
+baggy 0.5
+bails 0.5
 baits
-baked
-baker
-bakes
+baked 0.25
+baker 0.5
+bakes 0.25
 baldy
-bales
-balls
-bally
+bales 0.25
+balls 0.25
+bally 0.25
 balmy
-banal
-bands
+banal 0.5
+bands 0.5
 bandy
 bangs
 banjo
-banks
-barbs
-bards
-bared
-bares
+banks 0.5
+barbs 0.25
+bards 0.5
+bared 0.25
+bares 0.25
 barge
-barks
-barns
+barks 0.5
+barns 0.5
 baron
 barre
-basal
-based
-bases
+basal 0.5
+based 0.5
+bases 0.25
 basic
 basil
 basin
-basis
+basis 0.25
 batch
-bates
+bates 0.25
 bathe
 baths
 batik
 baton
-batty
+batty 0.5
 bawdy
 bayou
 beach
@@ -228,17 +228,17 @@ beaut
 bebop
 beech
 beefy
-beeps
+beeps 0.5
 beers
-beets
+beets 0.5
 began
 begin
-begum
+begum 0.25
 begun
 beige
 being
 belle
-bells
+bells 0.5
 belly
 below
 belts
@@ -246,24 +246,24 @@ bench
 bends
 bendy
 beret
-berks
+berks 0.25
 berry
 berth
-beryl
+beryl 0.25
 beset
-bests
-betel
-bevel
+bests 0.5
+betel 0.25
+bevel 0.5
 bezel
 bible
 bicep
 bidet
-bight
+bight 0.25
 bigot
 biker
-bikes
+bikes 0.5
 bilge
-bills
+bills 0.5
 billy
 bimbo
 binds
@@ -285,7 +285,7 @@ blank
 blast
 blaze
 bleak
-bleed
+bleed 0.5
 bleep
 blend
 bless
@@ -322,7 +322,7 @@ bogey
 bogus
 boils
 bolts
-bolus
+bolus 0.25
 bombs
 bonds
 boned
@@ -331,14 +331,14 @@ bones
 bongo
 bonny
 bonus
-boobs
+boobs 0.5
 booby
-booed
-books
-booms
+booed 0.5
+books 0.5
+booms 0.5
 boost
 booth
-boots
+boots 0.5
 booty
 booze
 boozy
@@ -352,13 +352,13 @@ bossy
 bough
 bound
 bouts
-bowed
+bowed 0.5
 bowel
 bower
 bowls
-boxed
+boxed 0.5
 boxer
-boxes
+boxes 0.5
 brace
 brags
 braid
@@ -374,8 +374,8 @@ brawl
 brawn
 bread
 break
-bream
-breed
+bream 0.25
+breed 0.5
 brews
 bribe
 brick
@@ -394,7 +394,7 @@ broom
 broth
 brown
 brows
-bruin
+bruin 0.25
 brunt
 brush
 brute
@@ -409,7 +409,7 @@ built
 bulbs
 bulge
 bulky
-bulls
+bulls 0.5
 bully
 bumps
 bumpy
@@ -417,16 +417,16 @@ bunch
 bunks
 bunny
 buoys
-burgh
+burgh 0.25
 burka
 burly
 burns
 burnt
 burqa
-bursa
+bursa 0.25
 burst
-busby
-buses
+busby 0.25
+buses 0.5
 bushy
 busts
 busty
@@ -444,55 +444,55 @@ cache
 cacti
 cadet
 cadre
-cafes
-caged
-cages
+cafes 0.5
+caged 0.5
+cages 0.25
 cairn
-caked
-cakes
-calls
+caked 0.25
+cakes 0.25
+calls 0.25
 calms
 camel
 cameo
 camps
 campy
-canal
+canal 0.5
 candy
-canes
-canny
+canes 0.5
+canny 0.5
 canoe
 canon
 canto
 caper
-capes
+capes 0.5
 carat
 carbs
-cards
-cared
-carer
-cares
+cards 0.5
+cared 0.25
+carer 0.5
+cares 0.25
 cargo
 carol
-carry
-carts
+carry 0.5
+carts 0.5
 carve
-cased
-cases
-casks
+cased 0.5
+cases 0.25
+casks 0.25
 caste
-casts
-catch
+casts 0.25
+catch 0.5
 cater
-catty
+catty 0.5
 cause
-caved
-caves
+caved 0.25
+caves 0.25
 cease
 cedar
-ceded
+ceded 0.5
 celeb
 cello
-cells
+cells 0.5
 cents
 chaff
 chain
@@ -511,7 +511,7 @@ chasm
 chats
 cheap
 cheat
-check
+check 0.5
 cheek
 cheer
 chefs
@@ -520,7 +520,7 @@ chess
 chest
 chews
 chewy
-chick
+chick 0.5
 chief
 child
 chili
@@ -528,13 +528,13 @@ chill
 chime
 chimp
 china
-chine
+chine 0.25
 chink
 chino
 chins
 chips
 chirp
-chock
+chock 0.5
 choir
 choke
 chomp
@@ -542,7 +542,7 @@ chops
 chord
 chore
 chose
-chuck
+chuck 0.5
 chump
 chums
 chunk
@@ -550,14 +550,14 @@ churn
 chute
 cider
 cigar
-cilia
+cilia 0.25
 cinch
 circa
 cited
 cites
 civic
 civil
-clack
+clack 0.5
 claim
 clamp
 clams
@@ -573,14 +573,14 @@ clean
 clear
 cleft
 clerk
-click
+click 0.5
 cliff
 climb
 cling
 clink
 clips
 cloak
-clock
+clock 0.5
 clogs
 clone
 close
@@ -599,11 +599,11 @@ coals
 coast
 coats
 cobra
-cocks
+cocks 0.25
 cocky
 cocoa
-cocos
-coded
+cocos 0.25
+coded 0.5
 coder
 codes
 codex
@@ -627,9 +627,9 @@ conch
 condo
 cones
 conga
-cooks
-cools
-coons
+cooks 0.5
+cools 0.5
+coons 0.5
 coped
 coral
 cords
@@ -638,7 +638,7 @@ corgi
 corks
 corny
 corps
-costs
+costs 0.5
 couch
 cough
 could
@@ -652,7 +652,7 @@ covet
 covey
 cower
 crabs
-crack
+crack 0.5
 craft
 crags
 cramp
@@ -669,8 +669,8 @@ crazy
 creak
 cream
 credo
-creed
-creek
+creed 0.5
+creek 0.5
 creep
 creme
 crepe
@@ -678,13 +678,13 @@ crept
 crest
 crews
 cribs
-crick
+crick 0.5
 cried
 cries
 crime
 crimp
 crisp
-crock
+crock 0.5
 croft
 crone
 crony
@@ -712,8 +712,8 @@ cuppa
 curbs
 cured
 cures
-curia
-curie
+curia 0.25
+curie 0.25
 curls
 curly
 curry
@@ -726,24 +726,24 @@ cutie
 cycle
 cynic
 cysts
-daddy
+daddy 0.5
 daffy
 daily
 dairy
 daisy
-dales
-dally
-dames
+dales 0.25
+dally 0.5
+dames 0.5
 dance
-dandy
-dared
-dares
-darts
-dated
-dates
+dandy 0.5
+dared 0.25
+dares 0.25
+darts 0.5
+dated 0.25
+dates 0.5
 datum
 dawns
-dazed
+dazed 0.25
 deals
 dealt
 deans
@@ -759,13 +759,13 @@ decks
 decor
 decoy
 decry
-deeds
+deeds 0.5
 deems
 defer
-degas
+degas 0.25
 deity
 delay
-delft
+delft 0.25
 delta
 delve
 demon
@@ -776,26 +776,26 @@ dents
 depot
 depth
 derby
-desks
+desks 0.5
 deter
 detox
 deuce
 devil
 dials
 diary
-diced
+diced 0.5
 dicey
-dicks
+dicks 0.5
 diets
 digit
-dikes
+dikes 0.5
 dildo
 dilly
-dimer
+dimer 0.25
 dimes
 dimly
 dinar
-dined
+dined 0.5
 diner
 dingo
 dings
@@ -805,15 +805,15 @@ diode
 dirty
 disco
 discs
-disks
+disks 0.5
 ditch
 ditto
 ditty
 divan
 divas
-dived
+dived 0.25
 diver
-dives
+dives 0.5
 dizzy
 docks
 dodge
@@ -824,26 +824,26 @@ dogma
 doing
 dolls
 dolly
-domed
+domed 0.5
 domes
 donor
 doors
-doped
+doped 0.25
 dopey
 dorks
 dorky
 dorms
-dosed
-doses
+dosed 0.5
+doses 0.5
 dotty
 doubt
 dough
 douse
-doves
+doves 0.5
 downs
 downy
 dowry
-dozed
+dozed 0.25
 dozen
 draft
 drags
@@ -858,7 +858,7 @@ dread
 dream
 dregs
 dress
-dried
+dried 0.5
 drier
 dries
 drift
@@ -883,10 +883,10 @@ duchy
 ducks
 ducky
 ducts
-dudes
+dudes 0.5
 duels
 duets
-dukes
+dukes 0.5
 dumbo
 dummy
 dumps
@@ -894,34 +894,33 @@ dunce
 dunes
 dunks
 dunno
-duped
+duped 0.5
 duper
-durst
+durst 0.25
 dusky
 dusty
-dutch
 duvet
 dwarf
 dwell
 dwelt
 dying
 dykes
-eager
+eager 0.5
 eagle
-eared
+eared 0.25
 earls
 early
 earns
 earth
-eased
-easel
-eases
+eased 0.25
+easel 0.5
+eases 0.25
 eaten
-eater
-eaves
+eater 0.5
+eaves 0.25
 ebony
 edema
-edged
+edged 0.5
 edges
 edict
 edits
@@ -935,9 +934,9 @@ elegy
 elite
 elope
 elude
-elves
+elves 0.5
 email
-embed
+embed 0.5
 ember
 emcee
 emery
@@ -949,7 +948,7 @@ ended
 enema
 enemy
 enjoy
-enrol
+enrol 0.25
 ensue
 enter
 entry
@@ -962,19 +961,19 @@ equip
 erase
 erect
 erode
-erred
+erred 0.5
 error
 erupt
 essay
-ester
+ester 0.25
 ether
 ethic
 ethos
-ethyl
-etude
+ethyl 0.25
+etude 0.25
 euros
 evade
-evens
+evens 0.5
 event
 every
 evict
@@ -995,52 +994,52 @@ expos
 extra
 exude
 fable
-faced
-faces
+faced 0.25
+faces 0.25
 facet
 facts
-faded
-fades
-fails
+faded 0.25
+fades 0.5
+fails 0.5
 faint
 fairs
 fairy
 faith
-faked
-faker
-fakes
-falls
+faked 0.25
+faker 0.5
+fakes 0.25
+falls 0.25
 false
-famed
+famed 0.5
 fancy
 fangs
-fanny
+fanny 0.5
 farce
-fared
-fares
+fared 0.25
+fares 0.25
 farms
-farts
-fasts
-fatal
-fated
-fates
-fatty
+farts 0.5
+fasts 0.25
+fatal 0.5
+fated 0.25
+fates 0.25
+fatty 0.5
 fatwa
 fault
 fauna
-faves
+faves 0.25
 favor
 fears
 feast
 feats
 fecal
 feces
-feeds
-feels
+feeds 0.5
+feels 0.5
 feign
 feint
 fella
-fells
+fells 0.5
 felon
 femur
 fence
@@ -1051,7 +1050,7 @@ fetal
 fetch
 fetus
 feuds
-fever
+fever 0.5
 fewer
 fiber
 fibre
@@ -1064,7 +1063,7 @@ fight
 filed
 files
 filet
-fills
+fills 0.5
 filly
 films
 filth
@@ -1073,19 +1072,19 @@ finch
 finds
 fined
 finer
-fines
-fired
+fines 0.5
+fired 0.5
 fires
 firms
 first
-firth
+firth 0.25
 fishy
 fists
 fiver
-fives
-fixed
+fives 0.5
+fixed 0.5
 fixer
-fixes
+fixes 0.5
 fizzy
 fjord
 flack
@@ -1104,7 +1103,7 @@ flats
 flaws
 fleas
 fleck
-flees
+flees 0.5
 fleet
 flesh
 flick
@@ -1144,8 +1143,8 @@ folio
 folks
 folly
 fonts
-foods
-fools
+foods 0.5
+fools 0.5
 footy
 foray
 force
@@ -1159,7 +1158,7 @@ forth
 forts
 forty
 forum
-fossa
+fossa 0.25
 fouls
 found
 fours
@@ -1171,9 +1170,9 @@ franc
 frank
 fraud
 freak
-freed
+freed 0.5
 freer
-frees
+frees 0.5
 fresh
 frets
 friar
@@ -1203,7 +1202,7 @@ funny
 furor
 furry
 fused
-fuses
+fuses 0.5
 fussy
 futon
 fuzzy
@@ -1211,31 +1210,31 @@ gabby
 gable
 gaffe
 gains
-gales
+gales 0.25
 gamer
-games
+games 0.5
 gamma
 gamut
-gangs
-ganja
-gases
-gasps
-gated
-gates
+gangs 0.5
+ganja 0.5
+gases 0.25
+gasps 0.5
+gated 0.5
+gates 0.25
 gator
 gaudy
-gauge
+gauge 0.5
 gaunt
 gauze
 gavel
-gazed
-gazes
+gazed 0.25
+gazes 0.25
 gears
 gecko
-geeks
+geeks 0.5
 geeky
 geese
-genes
+genes 0.5
 genie
 genre
 gents
@@ -1247,14 +1246,14 @@ ghoul
 giant
 giddy
 gifts
-gills
+gills 0.5
 gimme
 girls
 girly
 girth
 given
 giver
-gives
+gives 0.5
 gizmo
 glade
 gland
@@ -1286,7 +1285,7 @@ golds
 golly
 gonna
 gonzo
-goods
+goods 0.5
 goody
 gooey
 goofy
@@ -1318,7 +1317,7 @@ gravy
 grays
 graze
 great
-greed
+greed 0.5
 green
 greet
 greys
@@ -1369,43 +1368,43 @@ gusty
 gutsy
 gypsy
 habit
-hacks
+hacks 0.5
 haiku
-hails
+hails 0.5
 hairs
 hairy
 halal
-hales
-halls
+hales 0.25
+halls 0.25
 halos
 halts
 halve
 hammy
-hands
+hands 0.5
 handy
 hangs
-hanks
-happy
+hanks 0.5
+happy 0.5
 hardy
 harem
-hares
+hares 0.25
 harms
 harps
 harpy
-harry
+harry 0.5
 harsh
 haste
 hasty
-hatch
-hated
+hatch 0.5
+hated 0.5
 hater
-hates
+hates 0.25
 hauls
 haunt
 haven
-haves
+haves 0.25
 havoc
-hawks
+hawks 0.5
 hazel
 heads
 heady
@@ -1437,10 +1436,10 @@ hicks
 hides
 highs
 hijab
-hiked
+hiked 0.5
 hiker
-hikes
-hills
+hikes 0.5
+hills 0.5
 hilly
 hinds
 hinge
@@ -1450,10 +1449,10 @@ hippy
 hired
 hires
 hitch
-hives
+hives 0.5
 hoard
 hobby
-hogan
+hogan 0.25
 hoist
 hokey
 holds
@@ -1468,8 +1467,8 @@ honey
 honky
 honor
 hooch
-hoods
-hooks
+hoods 0.5
+hooks 0.5
 hoops
 hoped
 hopes
@@ -1478,7 +1477,7 @@ horns
 horny
 horse
 hosed
-hoses
+hoses 0.25
 hosts
 hotel
 hotly
@@ -1500,7 +1499,7 @@ hunky
 hunts
 hurry
 hurts
-husks
+husks 0.5
 husky
 hutch
 hydra
@@ -1534,7 +1533,7 @@ inked
 inlay
 inlet
 inner
-innit
+innit 0.25
 input
 inset
 intel
@@ -1551,18 +1550,16 @@ issue
 itchy
 items
 ivory
-jacks
-jaded
-jails
-japan
+jacks 0.5
+jaded 0.25
+jails 0.5
 jaunt
-jawed
-jazzy
+jawed 0.5
+jazzy 0.5
 jeans
-jeeps
+jeeps 0.5
 jello
-jelly
-jenny
+jelly 0.5
 jerks
 jerky
 jetty
@@ -1571,13 +1568,12 @@ jiffy
 jihad
 jimmy
 jocks
-johns
 joins
 joint
-joked
+joked 0.5
 joker
 jokes
-jolly
+jolly 0.5
 judge
 juice
 juicy
@@ -1587,35 +1583,35 @@ jumpy
 junta
 juror
 kanji
-kappa
-karat
-karma
-karts
-kayak
+kappa 0.5
+karat 0.5
+karma 0.5
+karts 0.5
+kayak 0.5
 kebab
-keeps
-keyed
+keeps 0.5
+keyed 0.5
 khaki
 khans
-kicks
+kicks 0.5
 kiddo
-kills
+kills 0.25
 kilns
 kilos
 kinda
 kinds
 kings
-kinks
+kinks 0.5
 kinky
 kiosk
-kites
-kitty
+kites 0.5
+kitty 0.5
 kiwis
 knack
 knave
 knead
 kneel
-knees
+knees 0.5
 knell
 knelt
 knife
@@ -1628,42 +1624,42 @@ known
 knows
 koala
 kooky
-krill
+krill 0.5
 kudos
-label
+label 0.5
 labia
 labor
-laced
-laces
-lacks
+laced 0.5
+laces 0.5
+lacks 0.5
 laden
 ladle
 lager
-laird
+laird 0.25
 laity
-lakes
-lamas
+lakes 0.25
+lamas 0.5
 lambs
 lamps
 lance
-lands
-lanes
+lands 0.5
+lanes 0.5
 lanky
 lapel
 lapse
 larch
 large
-largo
-larva
+largo 0.25
+larva 0.5
 laser
 lasso
-lasts
+lasts 0.25
 latch
 later
 latex
 lathe
-latte
-lauds
+latte 0.5
+lauds 0.25
 laugh
 lawns
 layer
@@ -1684,30 +1680,30 @@ least
 leave
 ledge
 leech
-leeks
+leeks 0.5
 leery
 lefty
 legal
 legit
-lemma
+lemma 0.25
 lemme
 lemon
 lemur
 lends
 leper
 levee
-level
-lever
+level 0.5
+lever 0.5
 liars
 libel
 licks
 liege
-liens
+liens 0.25
 lifts
 light
-liked
+liked 0.5
 liken
-likes
+likes 0.5
 lilac
 limbo
 limbs
@@ -1716,19 +1712,19 @@ limit
 lined
 linen
 liner
-lines
+lines 0.5
 lingo
 links
 lions
 lipid
-lisle
+lisle 0.25
 lists
 liter
 litre
-lived
+lived 0.5
 liven
 liver
-lives
+lives 0.5
 livid
 llama
 loads
@@ -1739,7 +1735,7 @@ lobed
 lobes
 local
 locks
-locum
+locum 0.25
 locus
 lodge
 lofts
@@ -1751,33 +1747,33 @@ loins
 lolly
 loner
 longs
-looks
-looms
-loons
+looks 0.5
+looms 0.5
+loons 0.5
 loony
-loops
+loops 0.5
 loopy
 loose
 lopes
 lords
 lorry
 loser
-loses
+loses 0.5
 lotto
 lotus
-lough
+lough 0.25
 louse
 lousy
-loved
+loved 0.5
 lover
-loves
+loves 0.5
 lovey
 lower
 lowly
 loyal
 lucid
 lucky
-lumen
+lumen 0.25
 lumps
 lumpy
 lunar
@@ -1799,58 +1795,57 @@ macho
 macro
 madam
 madly
-mafia
-mages
+mafia 0.5
+mages 0.25
 magic
 magma
-magus
+magus 0.25
 maids
-mails
+mails 0.5
 mains
 maize
 major
-maker
-makes
-males
-malls
-mamas
-mamba
+maker 0.5
+makes 0.25
+males 0.25
+malls 0.25
+mamas 0.5
+mamba 0.5
 mambo
-mamma
-mammy
-manga
+mamma 0.25
+mammy 0.5
+manga 0.5
 mange
 mango
-mania
+mania 0.5
 manic
 manly
-manna
+manna 0.5
 manor
-manta
+manta 0.5
 maple
 march
-mares
+mares 0.25
 marge
-maria
-marks
-marry
+marks 0.5
+marry 0.5
 marsh
-masks
+masks 0.25
 mason
-masts
+masts 0.25
 match
-mated
-mater
-mates
+mated 0.25
+mater 0.25
+mates 0.25
 matey
 matte
 mauve
 maven
-maxed
-maxim
+maxed 0.25
+maxim 0.5
 maybe
 mayor
-mazes
+mazes 0.25
 meals
 means
 meant
@@ -1873,28 +1868,28 @@ merit
 merry
 messy
 metal
-meted
+meted 0.25
 meter
 metre
 metro
-mezzo
+mezzo 0.25
 micro
 midge
 midst
 might
-mikes
+mikes 0.5
 miler
-miles
+miles 0.5
 milfs
 milks
 milky
-mills
+mills 0.5
 mimic
 mince
 minds
 mined
 miner
-mines
+mines 0.5
 minis
 minor
 mints
@@ -1903,14 +1898,14 @@ minus
 mired
 mirth
 miser
-mists
+mists 0.5
 misty
 mites
 mitre
 mitts
-mixed
+mixed 0.5
 mixer
-mixes
+mixes 0.5
 moans
 mocha
 mocks
@@ -1929,15 +1924,15 @@ mommy
 money
 monks
 month
-moods
+moods 0.5
 moody
-moons
+moons 0.5
 moors
 moose
 moped
 moral
-moray
-morel
+moray 0.25
+morel 0.25
 mores
 moron
 morph
@@ -1953,26 +1948,26 @@ mount
 mourn
 mouse
 mouth
-moved
+moved 0.5
 mover
-moves
+moves 0.5
 movie
 mowed
 mower
 moxie
 mucus
 muddy
-mufti
+mufti 0.25
 muggy
 mulch
 mules
 mummy
-mumps
+mumps 0.5
 munch
 mural
 murky
 mused
-muses
+muses 0.5
 mushy
 music
 musty
@@ -1981,30 +1976,30 @@ myrrh
 myths
 nacho
 nadir
-nails
+nails 0.5
 naive
-naked
-named
-names
-nanny
-nappy
-nasal
+naked 0.25
+named 0.5
+names 0.5
+nanny 0.5
+nappy 0.5
+nasal 0.5
 nasty
-natal
-natty
-naval
+natal 0.5
+natty 0.5
+naval 0.25
 navel
 nears
-neath
+neath 0.25
 necks
-needs
+needs 0.5
 needy
 negro
 nerds
 nerdy
 nerve
 nests
-never
+never 0.5
 newer
 newly
 nexus
@@ -2014,22 +2009,22 @@ nicks
 niece
 nifty
 night
-nines
+nines 0.5
 ninja
 ninth
 nitro
 noble
-nodal
+nodal 0.25
 nodes
 noise
 noisy
 nomad
-nooks
+nooks 0.5
 noose
 norms
 north
 nosed
-noses
+noses 0.5
 notch
 noted
 notes
@@ -2042,7 +2037,7 @@ nurse
 nutty
 nylon
 nymph
-oasis
+oasis 0.5
 oaths
 obese
 obeys
@@ -2066,7 +2061,7 @@ omits
 onion
 onset
 oomph
-oozes
+oozes 0.5
 opens
 opera
 opium
@@ -2084,7 +2079,7 @@ outed
 outer
 outta
 ovary
-ovate
+ovate 0.25
 ovens
 overs
 overt
@@ -2093,58 +2088,58 @@ owned
 owner
 oxide
 ozone
-paced
+paced 0.5
 pacer
-paces
-packs
+paces 0.25
+packs 0.25
 pacts
 paddy
 padre
 pagan
 pager
-pages
+pages 0.5
 pains
 paint
 pairs
 paleo
 paler
-pales
+pales 0.25
 palms
 palsy
 panda
 panel
-panes
-pangs
+panes 0.5
+pangs 0.5
 panic
 pansy
-pants
+pants 0.5
 papal
-paper
-pappy
-paras
-pared
-parka
-parks
-parry
+paper 0.5
+pappy 0.5
+paras 0.25
+pared 0.5
+parka 0.5
+parks 0.5
+parry 0.5
 parse
-parts
+parts 0.5
 party
-pasha
-passe
-pasta
+pasha 0.25
+passe 0.5
+pasta 0.5
 paste
-pasts
+pasts 0.25
 pasty
 patch
 paths
 patio
 patsy
-patty
+patty 0.5
 pause
-paved
-paves
+paved 0.25
+paves 0.25
 pawns
-payed
+payed 0.25
 payer
 peace
 peach
@@ -2153,10 +2148,10 @@ pearl
 pears
 pecan
 pedal
-peeks
-peels
-peeps
-peers
+peeks 0.25
+peels 0.5
+peeps 0.5
+peers 0.5
 peeve
 pelts
 penal
@@ -2172,39 +2167,39 @@ perky
 pesky
 pesos
 pesto
-pests
+pests 0.5
 petal
 peter
 petty
-phage
+phage 0.25
 phase
 phish
 phone
 phony
 photo
 piano
-picks
+picks 0.5
 picky
 piece
 piers
 piety
 piggy
-pikes
+pikes 0.5
 piled
 piles
-pills
+pills 0.5
 pilot
 pimps
 pinch
-pines
+pines 0.5
 pings
 pinks
 pinto
 pints
 pious
-piped
+piped 0.5
 piper
-pipes
+pipes 0.5
 pique
 pitch
 pithy
@@ -2241,35 +2236,35 @@ poems
 poets
 point
 poise
-poked
+poked 0.5
 poker
-pokes
+pokes 0.5
 pokey
 polar
 poles
 polio
 polka
-polls
+polls 0.5
 ponce
 ponds
 pooch
 pools
 poops
-popes
-poppa
+popes 0.5
+poppa 0.25
 poppy
 popup
 porch
 pores
-porky
+porky 0.25
 porno
 ports
 posed
 poser
-poses
+poses 0.25
 posit
 posse
-posts
+posts 0.5
 potty
 pouch
 pound
@@ -2285,13 +2280,13 @@ prick
 pride
 prime
 print
-prion
+prion 0.25
 prior
 prism
 privy
 prize
 probe
-profs
+profs 0.25
 promo
 proms
 prone
@@ -2316,7 +2311,7 @@ puked
 pulls
 pulse
 pumas
-pumps
+pumps 0.5
 punch
 punks
 punts
@@ -2350,7 +2345,7 @@ quick
 quiet
 quill
 quilt
-quint
+quint 0.25
 quips
 quirk
 quite
@@ -2359,67 +2354,67 @@ quota
 quote
 rabbi
 rabid
-raced
-racer
-races
-racks
+raced 0.25
+racer 0.5
+races 0.25
+racks 0.25
 radar
 radii
 radio
 radon
 rafts
-raged
-rages
+raged 0.25
+rages 0.25
 raids
-rails
-rains
+rails 0.5
+rains 0.5
 rainy
 raise
-rajah
-raked
-rakes
-rally
+rajah 0.25
+raked 0.25
+rakes 0.25
+rally 0.5
 ramps
 ranch
 randy
 range
-ranks
+ranks 0.5
 rants
-raped
-rapes
+raped 0.25
+rapes 0.5
 rapid
-rarer
+rarer 0.5
 raspy
-rated
-rates
+rated 0.25
+rates 0.25
 ratio
-raved
-ravel
-raven
-raves
+raved 0.25
+ravel 0.25
+raven 0.5
+raves 0.25
 rayon
-razed
-razor
+razed 0.25
+razor 0.5
 reach
 react
 reads
 ready
 realm
-reals
+reals 0.25
 reams
-rears
+rears 0.5
 rebel
 rebus
 rebut
 recap
 recon
 recur
-reeds
+reeds 0.5
 reedy
 reefs
-reeks
-reels
-reeve
+reeks 0.5
+reels 0.5
+reeve 0.25
 refer
 refit
 regal
@@ -2440,15 +2435,15 @@ reply
 rerun
 reset
 resin
-rests
+rests 0.5
 retro
 retry
 reuse
-revel
+revel 0.5
 revue
 rhino
 rhyme
-ricks
+ricks 0.25
 rider
 rides
 ridge
@@ -2466,13 +2461,13 @@ riots
 ripen
 risen
 riser
-rises
-risks
+rises 0.5
+risks 0.5
 risky
 rites
 rival
-riven
-river
+riven 0.25
+river 0.5
 rivet
 roach
 roads
@@ -2490,18 +2485,17 @@ rogue
 roles
 rolls
 roman
-romeo
-rondo
+rondo 0.25
 roofs
-rooks
-rooms
+rooks 0.5
+rooms 0.5
 roomy
 roost
-roots
+roots 0.5
 roped
 roper
 ropes
-roses
+roses 0.5
 rosin
 rotor
 rouge
@@ -2509,8 +2503,8 @@ rough
 round
 rouse
 route
-rover
-rowan
+rover 0.5
+rowan 0.25
 rowdy
 rowed
 rower
@@ -2532,57 +2526,57 @@ rural
 rusty
 saber
 sable
-sabra
+sabra 0.25
 sabre
-sacks
-sacra
+sacks 0.25
+sacra 0.25
 sadly
 safer
-safes
-sagas
-sages
-saggy
-sahib
-sails
+safes 0.25
+sagas 0.5
+sages 0.25
+saggy 0.5
+sahib 0.25
+sails 0.25
 saint
-saith
+saith 0.25
 salad
-sales
-sally
+sales 0.25
+sally 0.5
 salon
 salsa
-salts
+salts 0.5
 salty
 salve
 salvo
 samba
-sands
+sands 0.25
 sandy
-sappy
-saran
+sappy 0.5
+saran 0.25
 sarge
 sassy
 satin
 sauce
 saucy
 sauna
-saved
-saver
-saves
+saved 0.25
+saver 0.5
+saves 0.25
 savor
-savoy
-savvy
-sawed
-scabs
+savoy 0.25
+savvy 0.5
+sawed 0.5
+scabs 0.5
 scale
 scalp
 scaly
-scams
-scans
+scams 0.5
+scans 0.5
 scant
 scare
 scarf
-scars
+scars 0.5
 scary
 scene
 scent
@@ -2600,46 +2594,46 @@ scout
 scowl
 scrap
 screw
-scrim
-scrip
+scrim 0.25
+scrip 0.25
 scrub
 scrum
 scuba
-seals
-seams
-sears
-seats
+seals 0.5
+seams 0.5
+sears 0.5
+seats 0.5
 sects
 sedan
-seeds
+seeds 0.5
 seedy
-seeks
-seems
-seeps
+seeks 0.5
+seems 0.5
+seeps 0.5
 segue
-seine
+seine 0.25
 seize
-sells
+sells 0.5
 semen
 semis
 sends
-senna
+senna 0.25
 senor
 sense
-sepia
-septa
+sepia 0.25
+septa 0.25
 serfs
-serge
-serif
+serge 0.25
+serif 0.25
 serum
-serve
-servo
+serve 0.5
+servo 0.25
 setup
 seven
-sever
-sewed
+sever 0.5
+sewed 0.5
 sewer
-sexes
+sexes 0.5
 shack
 shade
 shady
@@ -2673,27 +2667,27 @@ shied
 shift
 shill
 shine
-shins
+shins 0.5
 shiny
-ships
+ships 0.5
 shire
 shirk
 shirt
-shits
+shits 0.5
 shoal
 shock
-shoes
+shoes 0.5
 shone
 shook
 shoot
-shops
+shops 0.5
 shore
 short
-shots
+shots 0.5
 shout
 shove
 shown
-shows
+shows 0.5
 showy
 shred
 shrew
@@ -2703,60 +2697,60 @@ shunt
 shush
 shuts
 sicko
-sided
-sides
+sided 0.5
+sides 0.5
 siege
 sieve
 sighs
 sight
 sigma
 signs
-silks
+silks 0.5
 silky
-sills
+sills 0.5
 silly
 silos
 since
-sings
-sinks
+sings 0.5
+sinks 0.5
 sinus
-sired
+sired 0.5
 siren
-sires
+sires 0.25
 sissy
 sited
-sites
-sixes
+sites 0.25
+sixes 0.25
 sixth
 sixty
-sized
-sizes
+sized 0.5
+sizes 0.25
 skate
 skeet
-skids
+skids 0.5
 skier
-skies
+skies 0.25
 skiff
-skill
+skill 0.5
 skimp
-skins
-skips
+skins 0.5
+skips 0.5
 skirt
-skits
+skits 0.5
 skull
 skunk
-slabs
+slabs 0.5
 slack
 slain
-slams
+slams 0.5
 slang
 slant
-slaps
+slaps 0.5
 slash
 slate
-slats
+slats 0.5
 slave
-slays
+slays 0.5
 sleds
 sleek
 sleep
@@ -2768,21 +2762,21 @@ slide
 slime
 slimy
 sling
-slips
-slits
+slips 0.5
+slits 0.5
 sloop
 slope
 sloth
-slots
-slows
+slots 0.5
+slows 0.5
 slugs
 slump
-slums
+slums 0.5
 slung
 slurp
-slurs
+slurs 0.5
 slush
-sluts
+sluts 0.5
 smack
 small
 smart
@@ -2820,18 +2814,18 @@ snout
 snows
 snowy
 snuff
-soaks
-soaps
+soaks 0.5
+soaps 0.5
 soapy
-soars
+soars 0.5
 sober
-socks
+socks 0.5
 sodas
 sofas
 soggy
 soils
 solar
-soles
+soles 0.5
 solid
 solos
 solve
@@ -2840,7 +2834,7 @@ songs
 sonic
 sonny
 sooty
-sores
+sores 0.5
 sorry
 sorta
 sorts
@@ -2851,7 +2845,7 @@ south
 sowed
 space
 spade
-spake
+spake 0.25
 spank
 spans
 spare
@@ -2863,7 +2857,7 @@ speak
 spear
 speck
 specs
-speed
+speed 0.5
 spell
 spend
 spent
@@ -2872,22 +2866,22 @@ spice
 spicy
 spied
 spiel
-spies
+spies 0.5
 spike
 spiky
 spill
 spine
-spins
+spins 0.5
 spiny
 spire
 spite
-spits
+spits 0.5
 splat
 split
 spoil
 spoke
 spoof
-spook
+spook 0.5
 spool
 spoon
 spore
@@ -2902,11 +2896,11 @@ spurt
 squad
 squat
 squid
-stabs
+stabs 0.5
 stack
 staff
 stage
-stags
+stags 0.5
 staid
 stain
 stair
@@ -2917,21 +2911,21 @@ stall
 stamp
 stand
 stank
-staph
+staph 0.25
 stare
 stark
-stars
+stars 0.5
 start
 stash
 state
-stats
+stats 0.5
 stave
 stays
 stead
 steak
 steal
 steam
-steed
+steed 0.5
 steel
 steep
 steer
@@ -2982,12 +2976,12 @@ stuns
 stunt
 style
 suave
-sucks
+sucks 0.5
 suede
 sugar
 suing
 suite
-suits
+suits 0.5
 sully
 sunny
 super
@@ -2996,7 +2990,7 @@ surge
 surly
 sushi
 swabs
-swain
+swain 0.25
 swami
 swamp
 swank
@@ -3024,52 +3018,52 @@ sword
 swore
 sworn
 swung
-synod
+synod 0.25
 synth
 syrup
-tabby
+tabby 0.5
 table
 taboo
-tabor
+tabor 0.25
 tacit
-tacks
+tacks 0.25
 tacky
 tacos
 taffy
 taiga
-tails
-taint
+tails 0.5
+taint 0.5
 taken
-taker
-takes
-tales
-talks
-tally
+taker 0.5
+takes 0.25
+tales 0.25
+talks 0.5
+tally 0.5
 talon
-tamed
+tamed 0.5
 tamer
 tango
 tangy
-tanks
-tapas
-taped
+tanks 0.5
+tapas 0.5
+taped 0.5
 taper
-tapes
+tapes 0.5
 tardy
 tarot
-tarts
+tarts 0.25
 taser
-tasks
-taste
-tasty
-tater
-taunt
+tasks 0.25
+taste 0.5
+tasty 0.5
+tater 0.5
+taunt 0.5
 taupe
 tawny
-taxed
-taxes
+taxed 0.25
+taxes 0.25
 taxis
-taxon
+taxon 0.25
 teach
 teams
 tears
@@ -3080,7 +3074,7 @@ teddy
 teens
 teeny
 teeth
-tells
+tells 0.5
 telly
 tempo
 temps
@@ -3090,17 +3084,17 @@ tenet
 tenor
 tense
 tenth
-tents
+tents 0.5
 tepid
 terms
 terns
 terry
 terse
-tests
+tests 0.5
 testy
-tetra
-texts
-thane
+tetra 0.25
+texts 0.5
+thane 0.25
 thank
 theft
 their
@@ -3169,16 +3163,16 @@ tonic
 tonne
 tools
 tooth
-toots
+toots 0.5
 topaz
 topic
 torch
 torso
-torts
+torts 0.5
 torus
 total
 totem
-totes
+totes 0.5
 touch
 tough
 tours
@@ -3206,7 +3200,7 @@ trawl
 trays
 tread
 treat
-trees
+trees 0.5
 treks
 trend
 triad
@@ -3214,7 +3208,7 @@ trial
 tribe
 trick
 tried
-trier
+trier 0.25
 tries
 trill
 trims
@@ -3237,7 +3231,7 @@ truss
 trust
 truth
 tryst
-tubal
+tubal 0.25
 tubby
 tuber
 tubes
@@ -3254,14 +3248,14 @@ tunic
 turbo
 turds
 turns
-tusks
+tusks 0.5
 tutor
-tutti
-twain
+tutti 0.25
+twain 0.25
 twang
 twats
 tweak
-tweed
+tweed 0.5
 tween
 tweet
 twerk
@@ -3295,7 +3289,7 @@ untie
 until
 unwed
 unzip
-upped
+upped 0.5
 upper
 upset
 urban
@@ -3315,13 +3309,13 @@ valet
 valid
 valor
 value
-valve
-vamps
+valve 0.25
+vamps 0.5
 vapid
 vapor
-vases
+vases 0.25
 vault
-veers
+veers 0.5
 vegan
 veils
 veins
@@ -3329,12 +3323,12 @@ venom
 vents
 venue
 verbs
-verge
-verse
-verso
-verve
-vests
-vexed
+verge 0.5
+verse 0.5
+verso 0.25
+verve 0.5
+vests 0.5
+vexed 0.5
 vials
 vibes
 vicar
@@ -3344,7 +3338,7 @@ views
 vigil
 vigor
 villa
-vines
+vines 0.5
 vinyl
 viola
 viper
@@ -3354,7 +3348,7 @@ visas
 visit
 visor
 vista
-vitae
+vitae 0.25
 vital
 vivid
 vixen
@@ -3367,63 +3361,61 @@ voids
 voila
 volts
 vomit
-voted
+voted 0.5
 voter
-votes
+votes 0.5
 vouch
-vowed
+vowed 0.5
 vowel
 vulva
 vying
 wacky
-waded
+waded 0.25
 wafer
-waged
+waged 0.5
 wager
-wages
+wages 0.25
 wagon
 waist
 waits
 waive
-wakes
-waldo
-wales
-walks
-walls
-wally
+wakes 0.25
+wales 0.25
+walks 0.5
+walls 0.25
+wally 0.5
 waltz
-wands
-waned
+wands 0.5
+waned 0.5
 wanna
 wants
-wards
-wares
-warms
-warns
-warts
+wards 0.5
+wares 0.25
+warms 0.5
+warns 0.5
+warts 0.5
 washy
-wasps
+wasps 0.5
 waste
 watch
 water
-watts
-waved
-waver
-waves
-waxed
-waxes
+watts 0.5
+waved 0.25
+waver 0.5
+waves 0.25
+waxed 0.25
+waxes 0.25
 wears
 weary
 weave
 wedge
-weeds
-weeks
-weeps
+weeds 0.5
+weeks 0.5
+weeps 0.5
 weigh
 weird
 welds
-wells
-welsh
+wells 0.5
 wench
 whack
 whale
@@ -3445,7 +3437,7 @@ white
 whole
 whoop
 whore
-whorl
+whorl 0.25
 whose
 wicks
 widen
@@ -3453,17 +3445,17 @@ wider
 widow
 width
 wield
-wight
+wight 0.25
 wilds
 wiles
-wills
+wills 0.5
 willy
 wimpy
 wince
 winch
 winds
 windy
-wines
+wines 0.5
 wings
 winks
 wiped
@@ -3474,14 +3466,14 @@ wires
 wiser
 witch
 witty
-wives
+wives 0.5
 woken
 woman
 women
 wonky
-woods
+woods 0.5
 woody
-wooed
+wooed 0.5
 words
 wordy
 works
@@ -3494,7 +3486,7 @@ worth
 would
 wound
 woven
-wowed
+wowed 0.5
 wraps
 wrath
 wreak
@@ -3510,16 +3502,16 @@ xenon
 xerox
 yacht
 yahoo
-yanks
+yanks 0.5
 yards
 yarns
 yawns
 yearn
 years
 yeast
-yells
+yells 0.5
 yield
-yikes
+yikes 0.5
 yolks
 young
 yours
@@ -3529,7 +3521,7 @@ yummy
 zebra
 zeros
 zippy
-zonal
-zoned
-zones
-zooms
+zonal 0.25
+zoned 0.5
+zones 0.5
+zooms 0.5
