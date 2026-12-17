@@ -1099,7 +1099,7 @@ button {
   border-top: 1px solid var(--line);
   flex: none;
 }
-/* the rounded box holds the text plus the emoji and GIF buttons */
+/* the rounded box around the text */
 .chat-field {
   flex: 1;
   min-width: 0;
@@ -1112,42 +1112,29 @@ button {
 .chat-field:focus-within {
   border-color: var(--text-dim);
 }
-/* as tall as one line of text, so they line up with it (and stay on the last line as the box grows) */
-/* 😀 over GIF, as tall as a one-line message box */
+/* 😀 then GIF on the outside edge, each as tall as a one-line message box; they stay on the last line as it grows */
 .field-tools {
   display: flex;
-  flex-direction: column;
   flex: none;
 }
 .field-tools .icon-btn {
   width: 32px;
-  height: 23px;
-  font-size: 16px;
+  height: 46px;
+  font-size: 18px;
   line-height: 1;
   border-radius: 6px;
 }
 .field-tools .gif-btn {
-  font-size: 10px;
+  font-size: 11px;
 }
-.field-tools .icon-btn:only-child {
-  height: 46px; /* no GIF key configured: the emoji button takes the full height */
-}
-/* touchscreens: bigger targets, and a taller message box so the column still matches it (2 × 28px) */
+/* touchscreens: bigger targets */
 @media (pointer: coarse) {
   .field-tools .icon-btn {
     width: 40px;
-    height: 28px;
-    font-size: 20px;
+    font-size: 22px;
   }
   .field-tools .gif-btn {
-    font-size: 12px;
-  }
-  .field-tools .icon-btn:only-child {
-    height: 56px;
-  }
-  .chat-input textarea {
-    padding-top: 15px;
-    padding-bottom: 15px;
+    font-size: 13px;
   }
 }
 .chat-input textarea {

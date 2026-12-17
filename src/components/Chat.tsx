@@ -327,7 +327,7 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
             }}
           />
         </div>
-        {/* a fixed column beside the box, so the text's width never changes */}
+        {/* side by side to the right of the box, GIF outermost; fixed, so the text's width never changes */}
         <div className="field-tools">
           <button
             type="button"
