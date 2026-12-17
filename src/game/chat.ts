@@ -2,6 +2,7 @@ import { addDoc, collection, doc, limitToLast, onSnapshot, orderBy, query, setDo
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { db } from '../firebase'
 import type { ChatMessage, Match, ReplyRef } from '../types'
+import { asGif } from './gifs'
 import { parseMd, toPlain } from './markdown'
 
 export const MAX_CHAT_LENGTH = 500
@@ -9,6 +10,7 @@ const MAX_SNIPPET = 140
 
 /** What a reply carries of the original: who wrote it and a plain-text snippet (spoilers stay hidden). */
 export function replyRef(m: ChatMessage): ReplyRef {
+  if (asGif(m.text)) return { id: m.id, by: m.by, text: 'GIF' }
   const plain = toPlain(parseMd(m.text)).replace(/\s+/g, ' ').trim()
   const text = [...plain].length > MAX_SNIPPET ? [...plain].slice(0, MAX_SNIPPET - 1).join('') + '…' : plain
   return { id: m.id, by: m.by, text }

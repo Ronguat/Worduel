@@ -26,6 +26,9 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+        env:
+          # GIF search in chat; set under Settings → Secrets and variables → Actions → Variables. Without it the GIF button is hidden.
+          VITE_KLIPY_KEY: ${{ vars.KLIPY_KEY }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

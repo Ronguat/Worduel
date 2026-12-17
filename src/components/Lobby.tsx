@@ -2,7 +2,7 @@ import type { User } from 'firebase/auth'
 import { Fragment, useMemo, useState } from 'react'
 import { logOut } from '../game/actions'
 import { hasUnreadChat } from '../game/chat'
-import { faceoffBoards, needsMe, otherPlayer } from '../game/logic'
+import { decodeAnswer, faceoffBoards, needsMe, otherPlayer } from '../game/logic'
 import { go } from '../hooks'
 import { useNameOf } from '../profiles'
 import type { BoardState, Match, Profile } from '../types'
@@ -50,6 +50,10 @@ function MatchCard({ m, me }: { m: Match; me: string }) {
             ? `${guesses} guess${guesses === 1 ? '' : 'es'}`
             : 'No guesses yet'
 
+  // once it's over, show what the words were: green if solved, grey if not
+  const answers =
+    m.status === 'finished' ? m.boards.filter((b) => b.a).map((b) => ({ word: decodeAnswer(b.a), solved: !!b.solvedBy })) : []
+
   let pill = { text: '', cls: '' }
   if (m.status === 'waiting') pill = { text: 'Waiting', cls: '' }
   else if (m.status === 'active') {
@@ -68,6 +72,15 @@ function MatchCard({ m, me }: { m: Match; me: string }) {
       <div className="grow">
         <div className="line1">
           {title}
+          {answers.length > 0 && (
+            <span className="answers">
+              {answers.map((a, i) => (
+                <span key={i} className={`answer ${a.solved ? 'solved' : 'missed'}`} title={a.solved ? 'Solved' : 'Not solved'}>
+                  {a.word}
+                </span>
+              ))}
+            </span>
+          )}
           {hasUnreadChat(m, me) && (
             <span className="unread-dot" title="Unread chat">
               💬

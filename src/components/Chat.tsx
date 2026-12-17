@@ -1,15 +1,14 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { MAX_CHAT_LENGTH, markChatRead, replyRef, sendMessage, useTypingSender } from '../game/chat'
+import { asGif, gifsEnabled, type Gif } from '../game/gifs'
 import { hasFormatting } from '../game/markdown'
 import { useStoredState } from '../hooks'
 import type { ChatMessage, Match } from '../types'
+import { EMOJI_CATEGORIES } from './emoji'
+import { GifPicker } from './GifPicker'
 import { Markdown } from './Markdown'
 
-const EMOJI = [
-  '😂', '🤣', '😅', '😭', '😤', '😎', '🤔', '🙃', '😏', '😬', '😜', '😱', '🤯', '🥳', '😈', '💀',
-  '👀', '🙄', '😴', '🤓', '😵', '🤡', '😘', '🤗', '👍', '👎', '👏', '🙌', '🤞', '💪', '🙏', '🤝',
-  '🔥', '💯', '🎉', '🏆', '🧠', '🍀', '🎯', '💥', '❤️', '💔', '🐐', '🍿', '⏰', '✅', '🟩', '🟨',
-]
+const RECENT_EMOJI = 16
 
 const EMOJI_ONLY = /^(?:\p{Extended_Pictographic}|\p{Emoji_Component}|‍|️|\s)+$/u
 
@@ -34,7 +33,10 @@ interface Props {
 export function Chat({ match, me, opponentName, messages, opponentTyping, onClose }: Props) {
   const matchId = match.id
   const [text, setText] = useStoredState(`chatDraft:${matchId}`, '')
-  const [picker, setPicker] = useState(false)
+  const [picker, setPicker] = useState<'emoji' | 'gif' | null>(null)
+  const [recent, setRecent] = useStoredState<string[]>('recentEmoji', [])
+  const emojiScroll = useRef<HTMLDivElement>(null)
+  const togglePicker = (p: 'emoji' | 'gif') => setPicker((cur) => (cur === p ? null : p))
   const [error, setError] = useState<string | null>(null)
   const [replyTo, setReplyTo] = useState<ChatMessage | null>(null)
   const [flashId, setFlashId] = useState<string | null>(null)
@@ -125,7 +127,7 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
     const reply = replyTo
     setText('')
     typing.stopped()
-    setPicker(false)
+    setPicker(null)
     setReplyTo(null)
     setError(null)
     try {
@@ -138,7 +140,28 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
     }
   }
 
+  // Picking a GIF sends it straight away, as its own message (keeping any reply you'd started).
+  const sendGif = async (gif: Gif) => {
+    const reply = replyTo
+    setPicker(null)
+    setReplyTo(null)
+    setError(null)
+    try {
+      await sendMessage(matchId, me, gif.url, reply ? replyRef(reply) : undefined)
+    } catch (e) {
+      console.error(e)
+      setReplyTo(reply)
+      setError("Couldn't send. Check your connection and try again.")
+    }
+  }
+
+  const keepPinned = () => {
+    const el = listRef.current
+    if (el && pinned.current) el.scrollTop = el.scrollHeight
+  }
+
   const insert = (emoji: string) => {
+    setRecent((r) => [emoji, ...r.filter((e) => e !== emoji)].slice(0, RECENT_EMOJI))
     const el = inputRef.current
     const start = el?.selectionStart ?? text.length
     const end = el?.selectionEnd ?? text.length
@@ -170,13 +193,14 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
         {messages.map((m, i) => {
           const prev = messages[i - 1]
           const showTime = !prev || m.at - prev.at > 15 * 60 * 1000
-          const big = !m.replyTo && m.text.length <= 12 && EMOJI_ONLY.test(m.text)
+          const gif = asGif(m.text)
+          const big = !gif && !m.replyTo && m.text.length <= 12 && EMOJI_ONLY.test(m.text)
           const side = m.by === me ? 'mine' : 'theirs'
           return (
             <div key={m.id} id={`msg-${m.id}`} className={`msg ${side}`}>
               {showTime && <div className="chat-time">{timeLabel(m.at)}</div>}
               <div
-                className={`bubble ${side} ${big ? 'big' : ''} ${flashId === m.id ? 'flash' : ''}`}
+                className={`bubble ${side} ${big ? 'big' : ''} ${gif ? 'gif' : ''} ${flashId === m.id ? 'flash' : ''}`}
                 title={`${timeLabel(m.at)} · right-click to reply`}
                 {...pressHandlers(m)}
               >
@@ -191,7 +215,18 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
                     <span>{m.replyTo.text}</span>
                   </button>
                 )}
-                <Markdown text={m.text} />
+                {gif ? (
+                  <img
+                    className="chat-gif"
+                    src={gif.src}
+                    alt="GIF"
+                    style={gif.width && gif.height ? { aspectRatio: `${gif.width} / ${gif.height}` } : undefined}
+                    onLoad={keepPinned}
+                    draggable={false}
+                  />
+                ) : (
+                  <Markdown text={m.text} />
+                )}
               </div>
             </div>
           )
@@ -207,15 +242,43 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
         )}
       </div>
       {error && <div className="chat-error">{error}</div>}
-      {picker && (
-        <div className="emoji-grid">
-          {EMOJI.map((e) => (
-            <button key={e} onClick={() => insert(e)}>
-              {e}
-            </button>
-          ))}
+      {picker === 'emoji' && (
+        <div className="emoji-picker">
+          <div className="emoji-tabs" aria-label="Jump to category">
+            {EMOJI_CATEGORIES.map((c, i) => (
+              <button
+                key={c.name}
+                title={c.name}
+                aria-label={c.name}
+                onClick={() => {
+                  const sec = emojiScroll.current?.querySelector<HTMLElement>(`[data-cat="${i}"]`)
+                  if (sec && emojiScroll.current) emojiScroll.current.scrollTop = sec.offsetTop // .emoji-scroll is position: relative
+                }}
+              >
+                {c.icon}
+              </button>
+            ))}
+          </div>
+          <div className="emoji-scroll" ref={emojiScroll}>
+            {[...(recent.length ? [{ name: 'Recent', emoji: recent }] : []), ...EMOJI_CATEGORIES].map((c) => {
+              const i = EMOJI_CATEGORIES.findIndex((x) => x.name === c.name)
+              return (
+                <section key={c.name} data-cat={i >= 0 ? i : undefined}>
+                  <h3>{c.name}</h3>
+                  <div className="emoji-grid">
+                    {c.emoji.map((e) => (
+                      <button key={e} onClick={() => insert(e)}>
+                        {e}
+                      </button>
+                    ))}
+                  </div>
+                </section>
+              )
+            })}
+          </div>
         </div>
       )}
+      {picker === 'gif' && <GifPicker onPick={(g) => void sendGif(g)} />}
       {replyTo && (
         <div className="reply-bar" data-by={replyTo.by === me ? 'me' : 'them'}>
           <button className="reply-target" onClick={() => jumpTo(replyTo.id)}>
@@ -242,9 +305,26 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
           void send()
         }}
       >
-        <button type="button" className="icon-btn" onClick={() => setPicker((p) => !p)} aria-label="Emoji">
+        <button
+          type="button"
+          className={`icon-btn ${picker === 'emoji' ? 'on' : ''}`}
+          onClick={() => togglePicker('emoji')}
+          aria-label="Emoji"
+          aria-pressed={picker === 'emoji'}
+        >
           😀
         </button>
+        {gifsEnabled && (
+          <button
+            type="button"
+            className={`icon-btn gif-btn ${picker === 'gif' ? 'on' : ''}`}
+            onClick={() => togglePicker('gif')}
+            aria-label="GIF"
+            aria-pressed={picker === 'gif'}
+          >
+            GIF
+          </button>
+        )}
         <textarea
           ref={inputRef}
           value={text}
