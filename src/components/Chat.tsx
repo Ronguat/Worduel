@@ -325,6 +325,7 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
             rows={1}
             maxLength={MAX_CHAT_LENGTH}
             placeholder={replyTo ? 'Reply' : 'Message'}
+            aria-label={replyTo ? 'Reply (Enter to send)' : 'Message (Enter to send)'}
             enterKeyHint="send"
             onChange={(e) => edit(e.target.value)}
             onKeyDown={(e) => {
@@ -361,11 +362,6 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
             )}
           </div>
         </div>
-        <button type="submit" className="send" disabled={!text.trim()} aria-label="Send" title="Send">
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden>
-            <path d="M3.4 20.4 21 12 3.4 3.6 3.4 10.2 15 12 3.4 13.8z" fill="currentColor" />
-          </svg>
-        </button>
       </form>
     </aside>
   )
