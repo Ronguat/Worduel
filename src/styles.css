@@ -1113,10 +1113,12 @@ button {
 .chat-field:focus-within {
   border-color: var(--text-dim);
 }
+/* as tall as one line of text, so they line up with it (and stay on the last line as the box grows) */
 .chat-field .icon-btn {
   width: 30px;
-  height: 36px;
+  height: 40px;
   font-size: 18px;
+  line-height: 1;
   flex: none;
 }
 .chat-field .gif-btn {
@@ -1152,6 +1154,7 @@ button {
   color: #fff;
   border-radius: 50%;
   padding: 0 0 0 2px;
+  margin-bottom: 2px; /* centred on a one-line message box (42px) */
 }
 .chat-input .send:disabled {
   opacity: 0.5;
