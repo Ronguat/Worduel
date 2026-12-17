@@ -82,25 +82,13 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
     window.setTimeout(() => setFlashId((f) => (f === id ? null : f)), 1400)
   }
 
-  // The emoji and GIF buttons sit beside a one-line message, then drop to a row underneath once it wraps, so a
-  // longer message gets the box's full width. They stay underneath until the box is emptied, so the layout doesn't
-  // flip back and forth as the text crosses the line.
-  const [stacked, setStacked] = useState(false)
-
   // Grow the message box with its text, up to the max-height in CSS.
   useLayoutEffect(() => {
     const el = inputRef.current
     if (!el) return
     el.style.height = 'auto'
-    if (!text) {
-      if (stacked) setStacked(false)
-    } else if (!stacked) {
-      const cs = getComputedStyle(el)
-      const oneLine = parseFloat(cs.lineHeight) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom)
-      if (text.includes('\n') || el.scrollHeight > oneLine + 4) setStacked(true)
-    }
     el.style.height = `${el.scrollHeight + 2}px`
-  }, [text, stacked])
+  }, [text])
 
   // Stay on the newest message when the list gets shorter (the message box growing, a reply or preview
   // appearing, a phone keyboard opening), unless you've scrolled up to read.
@@ -317,8 +305,7 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
           void send()
         }}
       >
-        {/* the emoji and GIF buttons sit inside the message box so the text gets the width */}
-        <div className={`chat-field ${stacked ? 'stacked' : ''}`}>
+        <div className="chat-field">
           <textarea
             ref={inputRef}
             value={text}
@@ -339,28 +326,29 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
               }
             }}
           />
-          <div className="field-tools">
+        </div>
+        {/* a fixed column beside the box, so the text's width never changes */}
+        <div className="field-tools">
+          <button
+            type="button"
+            className={`icon-btn ${picker === 'emoji' ? 'on' : ''}`}
+            onClick={() => togglePicker('emoji')}
+            aria-label="Emoji"
+            aria-pressed={picker === 'emoji'}
+          >
+            😀
+          </button>
+          {gifsEnabled && (
             <button
               type="button"
-              className={`icon-btn ${picker === 'emoji' ? 'on' : ''}`}
-              onClick={() => togglePicker('emoji')}
-              aria-label="Emoji"
-              aria-pressed={picker === 'emoji'}
+              className={`icon-btn gif-btn ${picker === 'gif' ? 'on' : ''}`}
+              onClick={() => togglePicker('gif')}
+              aria-label="GIF"
+              aria-pressed={picker === 'gif'}
             >
-              😀
+              GIF
             </button>
-            {gifsEnabled && (
-              <button
-                type="button"
-                className={`icon-btn gif-btn ${picker === 'gif' ? 'on' : ''}`}
-                onClick={() => togglePicker('gif')}
-                aria-label="GIF"
-                aria-pressed={picker === 'gif'}
-              >
-                GIF
-              </button>
-            )}
-          </div>
+          )}
         </div>
       </form>
     </aside>

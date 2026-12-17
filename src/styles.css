@@ -1108,44 +1108,29 @@ button {
   background: var(--bg-raised);
   border: 1px solid var(--line);
   border-radius: 19px;
-  padding-right: 3px;
-}
-.field-tools {
-  display: flex;
-  flex: none;
-}
-/* once the message wraps, the text takes the full width and the buttons move to a row underneath */
-.chat-field.stacked {
-  flex-wrap: wrap;
-}
-.chat-field.stacked textarea {
-  flex-basis: 100%;
-  padding-right: 14px;
-  padding-bottom: 2px;
-}
-.chat-field.stacked .field-tools {
-  width: 100%;
-  justify-content: flex-end;
-}
-.chat-field.stacked .icon-btn {
-  height: 30px;
 }
 .chat-field:focus-within {
   border-color: var(--text-dim);
 }
 /* as tall as one line of text, so they line up with it (and stay on the last line as the box grows) */
-.chat-field .icon-btn {
-  width: 30px;
-  height: 40px;
-  font-size: 18px;
-  line-height: 1;
+/* 😀 over GIF, as tall as a one-line message box */
+.field-tools {
+  display: flex;
+  flex-direction: column;
   flex: none;
 }
-.chat-field .gif-btn {
+.field-tools .icon-btn {
+  width: 32px;
+  height: 23px;
+  font-size: 16px;
+  line-height: 1;
+  border-radius: 6px;
+}
+.field-tools .gif-btn {
   font-size: 10px;
 }
-.chat-field .icon-btn.on {
-  background: var(--line);
+.field-tools .icon-btn:only-child {
+  height: 46px; /* no GIF key configured: the emoji button takes the full height */
 }
 .chat-input textarea {
   flex: 1;
@@ -1157,7 +1142,7 @@ button {
   background: none;
   border: none;
   border-radius: 19px;
-  padding: 8px 4px 8px 14px;
+  padding: 10px 14px;
   outline: none;
   resize: none;
   max-height: 150px;
