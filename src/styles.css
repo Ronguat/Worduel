@@ -1132,6 +1132,24 @@ button {
 .field-tools .icon-btn:only-child {
   height: 46px; /* no GIF key configured: the emoji button takes the full height */
 }
+/* touchscreens: bigger targets, and a taller message box so the column still matches it (2 × 28px) */
+@media (pointer: coarse) {
+  .field-tools .icon-btn {
+    width: 40px;
+    height: 28px;
+    font-size: 20px;
+  }
+  .field-tools .gif-btn {
+    font-size: 12px;
+  }
+  .field-tools .icon-btn:only-child {
+    height: 56px;
+  }
+  .chat-input textarea {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+}
 .chat-input textarea {
   flex: 1;
   min-width: 0;
