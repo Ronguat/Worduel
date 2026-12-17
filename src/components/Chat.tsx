@@ -327,17 +327,8 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
             }}
           />
         </div>
-        {/* side by side to the right of the box, GIF outermost; fixed, so the text's width never changes */}
+        {/* side by side to the right of the box, emoji outermost; fixed, so the text's width never changes */}
         <div className="field-tools">
-          <button
-            type="button"
-            className={`icon-btn ${picker === 'emoji' ? 'on' : ''}`}
-            onClick={() => togglePicker('emoji')}
-            aria-label="Emoji"
-            aria-pressed={picker === 'emoji'}
-          >
-            😀
-          </button>
           {gifsEnabled && (
             <button
               type="button"
@@ -349,6 +340,15 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
               GIF
             </button>
           )}
+          <button
+            type="button"
+            className={`icon-btn ${picker === 'emoji' ? 'on' : ''}`}
+            onClick={() => togglePicker('emoji')}
+            aria-label="Emoji"
+            aria-pressed={picker === 'emoji'}
+          >
+            😀
+          </button>
         </div>
       </form>
     </aside>
