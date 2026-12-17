@@ -305,47 +305,52 @@ export function Chat({ match, me, opponentName, messages, opponentTyping, onClos
           void send()
         }}
       >
-        <button
-          type="button"
-          className={`icon-btn ${picker === 'emoji' ? 'on' : ''}`}
-          onClick={() => togglePicker('emoji')}
-          aria-label="Emoji"
-          aria-pressed={picker === 'emoji'}
-        >
-          😀
-        </button>
-        {gifsEnabled && (
+        {/* the emoji and GIF buttons sit inside the message box so the text gets the width */}
+        <div className="chat-field">
+          <textarea
+            ref={inputRef}
+            value={text}
+            rows={1}
+            maxLength={MAX_CHAT_LENGTH}
+            placeholder={replyTo ? 'Reply' : 'Message'}
+            enterKeyHint="send"
+            onChange={(e) => edit(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape' && replyTo) {
+                e.preventDefault()
+                setReplyTo(null)
+              } else if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
+                // Enter sends; Shift+Enter adds a line break
+                e.preventDefault()
+                void send()
+              }
+            }}
+          />
           <button
             type="button"
-            className={`icon-btn gif-btn ${picker === 'gif' ? 'on' : ''}`}
-            onClick={() => togglePicker('gif')}
-            aria-label="GIF"
-            aria-pressed={picker === 'gif'}
+            className={`icon-btn ${picker === 'emoji' ? 'on' : ''}`}
+            onClick={() => togglePicker('emoji')}
+            aria-label="Emoji"
+            aria-pressed={picker === 'emoji'}
           >
-            GIF
+            😀
           </button>
-        )}
-        <textarea
-          ref={inputRef}
-          value={text}
-          rows={1}
-          maxLength={MAX_CHAT_LENGTH}
-          placeholder={replyTo ? 'Reply' : 'Message'}
-          enterKeyHint="send"
-          onChange={(e) => edit(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === 'Escape' && replyTo) {
-              e.preventDefault()
-              setReplyTo(null)
-            } else if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
-              // Enter sends; Shift+Enter adds a line break
-              e.preventDefault()
-              void send()
-            }
-          }}
-        />
-        <button type="submit" className="send" disabled={!text.trim()}>
-          Send
+          {gifsEnabled && (
+            <button
+              type="button"
+              className={`icon-btn gif-btn ${picker === 'gif' ? 'on' : ''}`}
+              onClick={() => togglePicker('gif')}
+              aria-label="GIF"
+              aria-pressed={picker === 'gif'}
+            >
+              GIF
+            </button>
+          )}
+        </div>
+        <button type="submit" className="send" disabled={!text.trim()} aria-label="Send" title="Send">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden>
+            <path d="M3.4 20.4 21 12 3.4 3.6 3.4 10.2 15 12 3.4 13.8z" fill="currentColor" />
+          </svg>
         </button>
       </form>
     </aside>
